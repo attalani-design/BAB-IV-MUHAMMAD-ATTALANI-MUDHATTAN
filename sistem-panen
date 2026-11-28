@@ -1,0 +1,4 @@
+mkdir sistem-panen
+cd sistem-panen
+git init
+git branch -M main
